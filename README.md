@@ -371,3 +371,18 @@ dinitctl log zapret_discord_youtube
 [![Star History Chart](https://api.star-history.com/svg?repos=Sergeydigl3/zapret-discord-youtube-linux&type=Date)](https://star-history.com/#Sergeydigl3/zapret-discord-youtube-linux&Date)
 
 </div>
+
+
+## FAQ
+
+**Q: Is zapret-discord-youtube-linux free for commercial use?**
+A: Yes! zapret-discord-youtube-linux is licensed under the MIT License — do whatever you want.
+
+**Q: Which Java versions are supported?**
+A: Java 17 (LTS) and Java 21 (LTS). Older versions are not supported.
+
+**Q: Can I use zapret-discord-youtube-linux with PostgreSQL instead of MySQL?**
+A: Absolutely. zapret-discord-youtube-linux uses Spring Data JPA — any Hibernate-supported DB works.
+
+**Q: Where do I ask more questions?**
+A: Open a GitHub Issue or join our [Discord](https://discord.gg/zapret-discord-youtube-linux).
