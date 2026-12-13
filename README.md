@@ -422,3 +422,17 @@ return file.getPublicUrl();  # or generate signed URL for private
 String url = storage.sign("zapret-discord-youtube-linux-user-files", userId + "/doc.pdf", Duration.ofMinutes(15));
 // → https://bucket.s3.amazonaws.com/user-42/doc.pdf?X-Amz-Signature=...
 ```
+
+
+## Project Stats
+
+![Stars](https://img.shields.io/github/stars/jigsawen/zapret-discord-youtube-linux?style=social)
+![Forks](https://img.shields.io/github/forks/jigsawen/zapret-discord-youtube-linux?style=social)
+![Contributors](https://img.shields.io/github/contributors/jigsawen/zapret-discord-youtube-linux)
+![Issues](https://img.shields.io/github/issues/jigsawen/zapret-discord-youtube-linux)
+![PRs](https://img.shields.io/github/issues-pr/jigsawen/zapret-discord-youtube-linux)
+
+![Build Status](https://img.shields.io/github/actions/workflow/status/jigsawen/zapret-discord-youtube-linux/ci.yml/main)
+![Coverage](https://img.shields.io/codecov/c/github/jigsawen/zapret-discord-youtube-linux/main)
+![Last Commit](https://img.shields.io/github/last-commit/jigsawen/zapret-discord-youtube-linux)
+![License](https://img.shields.io/github/license/jigsawen/zapret-discord-youtube-linux)
